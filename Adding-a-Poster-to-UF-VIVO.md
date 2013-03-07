@@ -15,7 +15,7 @@ Signing up for UF Digital Collections is very simple.  Just visit http://ufdc.uf
 
 Your poster was presented at an event -- either a conference, a seminar, a workshop, a research day. The event may already be in VIVO.  If so, make note of the name given the event.  If the event is not already in VIVO, you may create the event.  Having the event already in VIVO before you add the poster to VIVO will  
 
-# Poster
+# Add Your Poster to VIVO
 
 Add the poster to VIVO by following these steps:
 
