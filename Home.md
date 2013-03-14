@@ -2,4 +2,4 @@
 
 ## Procedures
 
-* [Add a UF Person to VIVO](Add a UF Person to VIVO)
+* [Adding a UF Person to VIVO](Adding a UF Person to VIVO)
