@@ -1,5 +1,3 @@
 # UF Data Quality Wiki
 
-## Procedures
-
-* [Adding a UF Person to VIVO](Adding a UF Person to VIVO)
+The wiki will contain pages regarding procedures, projects, and a few why pages describing why we do things in certain ways.
