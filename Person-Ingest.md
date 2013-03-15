@@ -2,7 +2,7 @@
 
 ## Background
 
-UF VIVO has based its people ingest on directory information.  We have recently (March 2013) determined that the directory does not have sufficient information to determine if a person should be in VIVO.  See [Who Should be in VIVO].  As a result, a new person ingest, described here, will be built, based on HR data.  Additional ingests -- DSR, papers, courses -- all add UF people and will be examined for consistency with the process here.  For additional background see [Getting the Right People in VIVO]
+UF VIVO has based its people ingest on directory information.  We have recently (March 2013) determined that the directory does not have sufficient information to determine if a person should be in VIVO.  See [Who Should be in VIVO](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Who-Should-Be-in-VIVO).  As a result, a new person ingest, described here, will be built, based on HR data.  Additional ingests -- DSR, papers, courses -- all add UF people and will be examined for consistency with the process here.  For additional background see [Getting the Right People in VIVO]
 
 ## Business Process
 
@@ -10,7 +10,7 @@ We will develop a business process to add, remove, mark people as former/current
 
 A draft process for discussion is below.
 
-1.	HR data is produced each day.  This data has a complete list of people with their UFIDs that meet the criteria for automated inclusion, as well as sufficient additional information (see below) to add people to VIVO as necessary, along with at least one position (note: the criteria for automated inclusion require that the person have a qualifying position at UF).  See [Who Should Be in VIVO].
+1.	HR data is produced each day.  This data has a complete list of people with their UFIDs that meet the criteria for automated inclusion, as well as sufficient additional information (see below) to add people to VIVO as necessary, along with at least one position (note: the criteria for automated inclusion require that the person have a qualifying position at UF).  See [Who Should Be in VIVO](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Who-Should-Be-in-VIVO).
 2.	Person-ingest.py is run every day on the HR data to generate a report of who will be added, who will be marked as current/former, and who should be removed.
 3.	The recommendations of person-ingest.py are reviewed by the data steward or designate.  If there are issues, they are discussed at a VIVO team meeting.  If there are no issues, the addition and subtraction RDF produced by person-ingest.py is applied to Dev.  If there are issues, they are noted in github and discussed with the VIVO team.  If there are no issues, proceed.
 4.	The addition and subtraction RDF is applied to production.  If there are issues they are entered into GitHub to be discussed with the team.  The report is sent to the team with a note regarding whether an issue was generated.
