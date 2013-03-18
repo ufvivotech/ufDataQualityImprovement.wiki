@@ -4,7 +4,7 @@
 
 UF has many type of organization.  Here are counts from March of 2013:
 
-1. Program",54 -- amorphous at UF.  Both academic programs and informal organizations can be called programs
+1. Program,54 -- amorphous at UF.  Both academic programs and informal organizations can be called programs
 1. Hospital,8 -- UF&Shands hospitals and the Student Health Care Center
 1. Library,18 -- campus branch libraries and the main libraries.  Everything is part of Smathers.
 1. Team,1 -- amorphous, self-asserted
