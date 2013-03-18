@@ -12,6 +12,8 @@ Course.  A course is an abstract entity representing an entry in the course cata
 
 Course section.  A course section is an instance of a course taught by a particular instructor in a specific academic term.
 
+Instructor.  If the ingest can not find the instructor in VIVO, a new UF Person will be created.
+
 ## Attributes
 
 Each academic term has
@@ -33,6 +35,14 @@ Course sections have
 1. A course section I'd.  These are unique over an academic term.
 1. Harvest name
 1. Harvest date time.
+
+Instructor.  Instructors are added if the UFID for the instructor as provided by the registrar can not be found.
+
+
+1. Name
+1. Name parts
+1. UFID
+1. UF Entity, foaf:Person
 
 ## Relationships
 
