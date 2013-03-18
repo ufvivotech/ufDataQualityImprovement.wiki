@@ -10,7 +10,10 @@ DSR data contains many "rows" for any particular VIVO grant.  The grant ingest a
 
 Each grant has a type as defined by UF Division of Sponsored Research.  Types are *to be determined by working with DSR* :
 
-1. ResearchGrant -- traditional grants to fund research 1. TrainingGrant -- grants to fund training 1. Contract -- grants to perform specific work 1. Other -- other grants
+1. ResearchGrant -- traditional grants to fund research 
+1. TrainingGrant -- grants to fund training 
+1. Contract -- grants to perform specific work 
+1. Other -- other grants
 
 # Grant attributes
 
