@@ -18,7 +18,7 @@ We can start with a few simple types of pages.  And a few pages that do not fit 
 
 - *Current* pages -- describe work going on about VIVO and using VIVO, but not led by the UF VIVO team.  Other departments are beginning to explore VIVO and use VIVO for their own purposes.
 
- - *Future* pages -- describe work we are not doing now.  A little beyond suggestions, but not yet projects, these are ideas for future funding, future project work that would improve VIVO.
+- *Future* pages -- describe work we are not doing now.  A little beyond suggestions, but not yet projects, these are ideas for future funding, future project work that would improve VIVO.
 
 ## Hmmm, cross linking pages is difficult?
 This page won't have a list of pages.  That seems difficult to create in GitHub Markdown.  But if someone can create a working example that doesn't involve cutting and pasting a tremendously long URL into this page, then perhaps we can cross link pages. Here's an example of a link to another page that works.  It was made with cut and paste of URL.  That's much harder than what happens in MediaWiki where you can link by simple reference to page name.
