@@ -2,7 +2,7 @@
 
 ## Background
 
-UF VIVO has based its people ingest on directory information.  We have recently (March 2013) determined that the directory does not have sufficient information to determine if a person should be in VIVO.  See [Who Should be in VIVO](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Who-Should-Be-in-VIVO).  As a result, a new person ingest, described here, will be built, based on HR data.  Additional ingests -- DSR, papers, courses -- all add UF people and will be examined for consistency with the process here.  For additional background see [Getting the Right People in VIVO]
+UF VIVO has based its people ingest on directory information.  We have recently (March 2013) determined that the directory does not have sufficient information to determine if a person should be in VIVO.  See [Who Should be in VIVO](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Who-Should-Be-in-VIVO).  As a result, a new person ingest, described here, will be built, based on HR data.  Additional ingests -- DSR, papers, courses -- all add UF people and will be examined for consistency with the process here.  For additional background see [Who Should be in VIVO]()
 
 ## Business Process
 
