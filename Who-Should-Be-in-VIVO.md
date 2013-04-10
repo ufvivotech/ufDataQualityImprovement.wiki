@@ -32,6 +32,10 @@ All instructors (teachers of record of UF courses) are listed in VIVO.  Instruct
 
 All investigators (named PI, or co-PI or key personnel) named by the university as participants in one or more UF grant awards (of any kind -- research, education, contract) are listed in VIVO.  Investigators have UFID and are represented in departments.
 
+# Volunteer exception
+
+Some people volunteer to be in VIVO -- graduate students, Shands employees, collaborators.
+
 # Unsure of an edge case?
 
 From time to time we will discover classes of people, or individual cases, that do not appear to be cleanly decided -- should the person or group be in or out of VIVO.  The answer in such cases is -- stay out of VIVO until the VIVO team has had a chance to discuss, decide and clarify this document.
