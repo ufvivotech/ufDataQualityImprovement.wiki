@@ -3,7 +3,7 @@ UF would consider having VIVO be an enterprise system -- one officially recogniz
 1. Solid ingests for all domains
     1. **Under Development** Grants
     1. **Completed** People, contact, position, privacy
-    1. **In pprogress** Courses
+    1. **In Progress** Courses
     1. **Completed** Papers
     1. **Finish Documentation** UF Orgs.  UF Orgs are currently up to date.  A documented process is needed regarding org maintenance.
 1. Solid procedures and definitions for all data elements. Significant work remains to document processes and best practices for the elements in the VIVO index.
