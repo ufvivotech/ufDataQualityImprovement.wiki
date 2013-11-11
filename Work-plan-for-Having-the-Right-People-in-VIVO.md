@@ -2,7 +2,7 @@ UF struggled to define the set of UF people who should automatically have profil
 
 As of this writing, about 32,000 of the 52,000 UF people (foaf:Person and ufVivo:UFEntity) have UFIDs, confirming that the entity in VIVO is associated with a human known to UF.
 
-Here we describe some background on identifying people in the UF environment.  In related pages we will provide rules for who should be in VIVO and ho should not.  This page describes actions to be taken to move the state of UF VIVO toward a “clean” collection of appropriate UF people.
+Here we describe some background on identifying people in the UF environment.  In related pages we will provide rules for who should be in VIVO and who should not.  This page describes actions to be taken to move the state of UF VIVO toward a “clean” collection of appropriate UF people.
 
 # UFID and VIVO
 
@@ -18,17 +18,17 @@ See the article [Who should be in VIVO] regarding rules for inclusion and exclus
 
 # Who is in VIVO?
 
-The current (March 2013) UF VIVO contains many people should not be in VIVO and UF VIVO is missing many people who should be in VIVO.  The actions below will be taken to reconcile VIVO with university expectations:
+The current (Nov 2013) UF VIVO contains many people should not be in VIVO.  With the new person ingest(Sept 2013) the right people are being added to VIVO on a weekly basis.  The actions below will be taken to reconcile VIVO with university expectations:
 
-1. Remove incorrect working titles from profiles.  University machine-generated working titles are very inaccurate.  They are prominently displayed in VIVO.  Working titles of STUDENT, OPS and CUSTODIAL are generating intense concern that VIVO contains the wrong people.  VIVO does contain the wrong people, but not to the extent indicated by the working titles.  By removing all machine generated working titles, we can insure that if a working title is incorrect, it is at least a title created by the bearer.
+1. **Completed** Remove incorrect working titles from profiles.  University machine-generated working titles are very inaccurate.  They are prominently displayed in VIVO.  Working titles of STUDENT, OPS and CUSTODIAL are generating intense concern that VIVO contains the wrong people.  VIVO does contain the wrong people, but not to the extent indicated by the working titles.  By removing all machine generated working titles, we can insure that if a working title is incorrect, it is at least a title created by the bearer.
 1. Inspect and repair all ingests that create UF people:
-    * DSR ingest creates investigators
-    * Course ingest creates instructors
-    * Paper ingest creates authors
-1. Stop the directory harvest from creating people.  The directory does not contain sufficient information to determine if a person is appropriate to add to VIVO.  The directory harvest can continue to update contact information, working titles, home departments.
-1. Create a new [Person Ingest] (python-based) that will use HR records from the enterprise data warehouse to create a list of people who should be in VIVO based on the aforementioned rules.
-1. Develop an ontology extension for distinguishing people who do not have a current UF affiliation from those that do.
-1. Develop an ontology extension to indicate that a person has been manually added (manually added persons have a record on file indicting that they wish to be added).  We need to identify able who should be in VIVO.  Some people will be in VIVO because they have asked.  *Everyone* in VIVO must have an indication of *why* they are in VIVO – automatically ingested by policy, or added by manual process following their request to be added.
-1. Using HR data and the ontology extension, mark each person as currently affiliated or not.
+    * **In progress** DSR ingest creates investigators
+    * **Completed** Course ingest creates instructors
+    * **Completed** Paper ingest creates authors
+1. **Completed** Stop the directory harvest from creating people.  The directory does not contain sufficient information to determine if a person is appropriate to add to VIVO.  The directory harvest can continue to update contact information, working titles, home departments.
+1. **Completed** Create a new [Person Ingest] (python-based) that will use HR records from the enterprise data warehouse to create a list of people who should be in VIVO based on the aforementioned rules.
+1. **Completed** Develop an ontology extension for distinguishing people who do not have a current UF affiliation from those that do.
+1. Develop an ontology extension to indicate that a person has been manually added (manually added persons have a record on file indicting that they wish to be added).  Some people will be in VIVO because they have asked.  *Everyone* in VIVO must have an indication of *why* they are in VIVO – automatically ingested by policy, or added by manual process following their request to be added.
+1. **Completed** Using HR data and the ontology extension, mark each person as currently affiliated or not.
 1. Using the HR data, remove all people who should not be in VIVO, preserving those who were manually added and for which permission has been obtained and is on file.
 
