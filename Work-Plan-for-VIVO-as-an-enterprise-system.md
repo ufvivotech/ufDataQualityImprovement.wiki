@@ -7,4 +7,13 @@ UF would consider having VIVO be an enterprise system -- one officially recogniz
     1. **Completed** Papers
     1. **Finish Documentation** UF Orgs.  UF Orgs are currently up to date.  A documented process is needed regarding org maintenance.
 1. Solid procedures and definitions for all data elements. Significant work remains to document processes and best practices for the elements in the VIVO index.
-1. Improved processes for self-edit.  Data properties have been locked down as needed.  Significant work remains on object properties to allow large scale self-edit.
+1. Improved processes for self-edit.  Data properties have been locked down as needed.  Significant work remains on object properties to allow large scale self-edit.  In particular:
+    1. Education background (custom interface required)
+    1. Courses taught prior to UF (custom interface required)
+    1. Papers written (custom interface required, enter via DOI)
+    1. Grants obtained prior to UF (custom interface required)
+1. Improved data extract.  In particular:
+    1. Biosketch
+    1. Vitae
+    1. Visualizations
+    1. Reports
