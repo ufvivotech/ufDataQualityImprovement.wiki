@@ -1,6 +1,6 @@
 # Ingest PubMed attributes
 
-VIVO associates PubMed attributes with each paper in VIVO that is found in PubMed.
+VIVO associates PubMed attributes with each paper in VIVO that is found in PubMed.  PubMed attributes will be added to all papers that can be found in PubMed.  The PubMed attribute process will be added to publications ingest.
 
 ## Entities
 
