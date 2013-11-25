@@ -1,5 +1,3 @@
-# Maintaining the UF Organizational Structure in VIVO
-
 ## Background
 VIVO supports the concept of an organization.  An organization can have organizations within itself, leading the concept of an organizational chart. An organization can have more than one parent organization.  Organizations have one or more types, such as college, department, committee, or program.
 
