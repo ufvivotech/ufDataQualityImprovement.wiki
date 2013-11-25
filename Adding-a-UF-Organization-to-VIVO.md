@@ -1,4 +1,4 @@
-# What is a UF Organization?
+## What is a UF Organization?
 
 UF has many type of organization.  Here are counts from March of 2013:
 
@@ -27,7 +27,7 @@ UF has many type of organization.  Here are counts from March of 2013:
 1. AdministrativeUnit,10 -- use sparingly when a non-academic unit is not a department.  The Health Science center is an administrative unit.
 1. Division,27 -- University named some of its major administrative departments "Divisions". These are actually non-academic departments "Division of Sponsored Research" is a non-academic department, despite its label.  Divisions occur in large academic departments "Division of Hepatology" in Medicine, for example.
 
-# How to Enter a UF Organization
+## How to Enter a UF Organization
 
 1. In Site Admin, click on Add entity and pull down to the type of entity to be created (department, division, program, etc)
 1. Enter the name of the entity.  UF departments are named with just the discipline name:
