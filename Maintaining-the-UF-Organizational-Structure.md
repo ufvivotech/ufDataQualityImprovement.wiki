@@ -13,7 +13,7 @@ UF supports the concept of a department ID or Deptid.  Unfortunately, Deptid, is
 The SPARQL query below lists the UF organizations alphabetically with a count of the number of deptids of each:
 
 	# 
-	# List the UF orgs in Alphabetical order by name with a count of deptids for each
+	# List the UF orgs in alphabetical order by name with a count of deptids for each
 	#
 	SELECT ?uri (SAMPLE(DISTINCT ?xlabel) AS ?label) (COUNT(DISTINCT ?d) as ?ndeptid)
 	WHERE {
@@ -27,7 +27,7 @@ The SPARQL query below lists the UF organizations alphabetically with a count of
 	
 Output of this query is not included here.
 
-The SPARQL query below counts the number of deptids on each UF org and makes a frequency table of the number of organizations that have zero, one, two, and so on, number of deptids.
+The SPARQL query below counts the number of deptids on each UF organization and makes a frequency table of the number of organizations that have zero, one, two, and so on, number of deptids.
 
 	# 
 	# Make a frequency table of the number of Orgs having various numbers of deptids
@@ -126,7 +126,7 @@ The result of the query is shown below.  Semantic web types (Thing, Agent) have 
 	  2  Funding Organization
 	  2  Publisher
 	  2  Team
-	  1  NonGovernmental Organization
+	  1  Non Governmental Organization
 	  1  Consortium
 	  1  Research Organization
 	  1  University
@@ -151,6 +151,7 @@ The high level organization types are listed below.
 1. Hospital.  UF Health owns several hospitals as determined by reading UF Health web sites.  Hospitals partially owned by affiliated entities not included.
 1. Museum.  UF has several museums.  These are discovered by exploring UF web sites.
 1. Company. UF owns several companies as described in the annual UF Financial Report.
+1. Research Organization.  In very rare cases, an organization may be conducting research, or responsible for research, but it is not a center, institute, or other entity typical of research.
 
 VIVO contains many other organizations.  No effort is made to insure VIVO contains a complete list of these organizations.  Organizations in this group are added as needed to represent assertions on employee profiles.  For example, if an employee profile states that they served as the chair of a committee, then the committee is added to VIVO and the person's profile shows them as the chair with a date range.
 
@@ -161,7 +162,7 @@ Additional organization types are listed below.  In each case, the organization 
 1. Laboratory
 1. Association
 1. Publisher
-1. NonGovernmental Organization
+1. Non Governmental Organization
 1. Student Organization
 1. Team
 1. Consortium
@@ -174,7 +175,7 @@ Many UF organizations have employees, but this is not required.  All employees o
 
 Many UF organizations have deptids, but this is not required.
 
-All "high level" UF organizations should be in VIVO -- all colleges, departments, academic departments, libraries, museums, institutes and centers.  See list above.
+All "high level" UF organizations should be in VIVO -- all colleges, departments, academic departments, libraries, museums, institutes, clinical organizations and centers.  See list above.
 
 All UF organizations referred to by any UF employee on their profile will be in VIVO -- committees, programs, student organizations, and many more. These organizations will only be in VIVO if they are referred to on a person's profile.  UF VIVO does not contain all committees, all student organizations, all programs.  See list above.
 
@@ -186,7 +187,7 @@ All UF organizations referred to by any UF employee on their profile will be in 
 
 The grant ingest will create funding agencies, but none of these are UF organizations.
 
-The person ingest will attempt to associate each person with a home department.  If the home department can not be found in VIVO, an exception list is created, and reviewed by data managers to determine how best to proceed. See as needed by ingests below.
+The person ingest will attempt to associate each person with a home department by matching on deptid.  If deptid can not be found in VIVO,  an exception list is created, and reviewed by data managers to determine how best to proceed. See as needed by ingests below.
 
 The course ingest does not create departments.
 
@@ -196,29 +197,76 @@ Other ingests -- books, roles -- do not create UF organizations.
 
 ## Manual Processes
 
-1. As needed by Ingests
-1. In response to official University memo
-1. As discovered through DEPTID check
-1. Merged as needed from self-edit entries.
-1. Review of structure
+1. As needed by ingests.  As described previously, the person ingest attempts to locate people in departments by matching on deptid.  If the deptid can not be found, a note is made in the exception list of the ingest and the person is not added.  A data manager should review the exception is and for each deptid, determine if the deptid is for an organization new to VIVO, or if the deptid should be added to an existing organization.  VIVO does not attempt to model all sub structure of all organizations.  Typically, a department is represented at a high level.  Sub structure would be needed as organizations if the sub structures are well known across the university with their own identity, web presence, services and programs.  Core laboratories are represented as units within departments.  Minor administrative divisions are typically not represented.  For example, the Chemistry department has a fiscal office, as do many other major academic departments.  The deptid for the fiscal office can be associated with the Chemistry department.  No sub structure is needed.  A core facility in the Chemistry department that is used by others and may be known across the university would be created as a UF organization in VIVO, assigned its deptid and asserted to be an organization within the department of chemistry.  When all deptids have been added to VIVO, either attached to new or existing organizations, then the person ingest can be re run and all deptids will be found, and all people added properly.
+1. In response to official University memo.  The university regularly announces the creation of new organizational units.  New institutes, new centers, new non-academic departments and even new academic departments are created regularly. As administrative memos appear, the announced organizations are added to VIVO.  Deptids can be added as needed by ingests, or added from a review of the deptid list.
+1. As discovered through deptid check.  Every three months, the VIVO data managers conduct a manual review of the deptids, creating a correspondence list of the deptids found in VIVO with the deptids of the university.  All deptids in VIVO should be found on the university list of deptids.  If a deptid is found that is not on the university list, it can be removed from VIVO.  Many deptids will be found that are not in VIVO.  If these deptids are associated with high level  organizations not currently in VIVO, the high level organizations should be added.  This provides a double check against the administrative memos -- it is possible that organizations are created without announcement.  They will be found through the deptid check.
+1. Merged as needed from self-edit entries.  Self-editors may create new organizations that are duplicates of existing UF organizations.  For example, a self-editor may not find the College of Pharmacy, and proceed to create a duplicate organization called "College of Pharmacy."  VIVO data managers routinely review the logs to see which organizations have been created manually and determine if the organizations are duplicates of organizations already in VIVO.  When duplicates are found, they are merged.
+1. Review of structure.  The VIVO data management team is developing review processes for engaging the colleges, departments and others in review of the organizational structure.
+1. Review of additional materials.  Web sites, the annual financial report, institutional research organizational charts, official lists of centers and institutes are reviewed on a regular basis and compared to VIVO data.  Organizations are added or retired as needed.
 
 ## Data integrity and completeness
 
+VIVO makes no claim of completeness for UF organizations, except at the high level.
+
+For each UF organization, we do expect to have a parent organization, a complete and accurate name, and designation as a UF Entity.
+
+Optional elements include a photo, a web site address, deptid(s), text overview, phone, email address, and mailing address.
+
+The SPARQL query below is run regularly to review data for UF organizations.  Missing data elements are identified and added.
+
+	# List the UF orgs with useful summary attributes – counts of labels (should be 1, must not be zero),
+	# types (from most specific type), parents (must not be zero, except for the University of Florida, rarely
+	# not equal to 1), images (often zero, sometimes 1, should not be more than 1), web pages (often zero,
+	# often 1, rarely more than one), sponsorid (often zero, sometyimes 1, rarely more than 1), 
+	# deptid (if zero, the entity can have no people or grants or positions attached to it by automated processes)
+	# Only orgs marked UF Entity are included.
+	# Orgs with successors (that is obsolete orgs) are excluded
+	# Note:  vitro prefix has been renamed vitro1 and vitro2 to distinguish the two vitro name spaces
+	PREFIX vitro1: <http://vitro.mannlib.cornell.edu/ns/vitro/0.7#>
+	PREFIX vitro2: <http://vitro.mannlib.cornell.edu/ns/vitro/public#>
+	SELECT (COUNT(DISTINCT ?label) AS ?clabel) (SAMPLE(DISTINCT ?label) AS ?slabel) 
+		(COUNT(DISTINCT ?type) AS ?ctype)  (MAX(DISTINCT ?type) AS ?stype) (COUNT(DISTINCT ?parent) AS ?parent)
+		(SAMPLE(DISTINCT ?parent) AS ?sparent) (COUNT(DISTINCT ?image) AS ?cimage)  (SAMPLE(DISTINCT ?image) AS ?simage) 
+		(COUNT(DISTINCT ?webpage) AS ?cwebpage)  (SAMPLE(DISTINCT ?webpage) AS ?swebpage) 
+		(COUNT(DISTINCT ?sponsor) AS ?csponsor)  (SAMPLE(DISTINCT ?sponsor) AS ?ssponsor)
+		(COUNT(DISTINCT ?deptid) AS ?cdeptid)  (MIN(DISTINCT ?deptid) AS ?sdeptid) ?x
+	WHERE {
+	?x a foaf:Organization .
+	?x a ufVivo:UFEntity .
+	OPTIONAL {?x vitro1:mostSpecificType ?type .}
+	OPTIONAL {?x vivo:subOrganizationWithin ?parent .}
+	OPTIONAL {?x vitro2:mainImage ?image . }
+	OPTIONAL {?x rdfs:label ?label .}
+	OPTIONAL {?x vivo:webpage ?webpage .}
+	OPTIONAL {?x ufVivo:sponsorID ?sponsor .}
+	OPTIONAL {?x ufVivo:deptID ?deptid .}
+	OPTIONAL {?x vivo:hasSuccessorOrganization ?successor .}
+	FILTER (!bound(?successor))
+	}
+	GROUP BY ?x
+
+
+## Future data
+
+Organizations could be geo-located.  This would be particularly useful for extension units and clinical organizations and would provide data for UF impact across the state.  Geo-locating academic departments and other units could provide for way finding via VIVO.
+
+Some data for organizations could be computed nightly and updated in VIVO.  Rather than performing SPARQL queries in real-time, nightly jobs could provide summaries at the organizational level regarding number of employees, number and dollar amounts of grant awards by year, and other metrics.
 
 ## How to Enter a UF Organization
 
-1. Organization Type
-    1. College
-	1. School
-	1. Department
-	1. Academic Department
-	1. Program
-	1. Administrative Unit
-1. Official Name
-1. Organization Within
-1. UF Entity
-1. Web site, if any
-1. Deptid, if any.  Without a Deptid, no employee will ever have the UF organization in question markes
+1. In Site Admin, click on Add entity and pull down to the type of entity to be created (department, division, program, etc)
+1. Enter the name of the entity.  UF departments are named with just the discipline name:
+    * UF Department of Chemistry is incorrect
+    * Department of Chemistry is incorrect
+    * Chemistry, Department of is incorrect
+    * Chemistry _is correct_
+1. On the page of the entity, add a web page for the entity pointing at the entity's web page on the web.
+1. Add an "organization Within assertion.  Click on the "+" sign under Organization Within.  On the subsequent page select an existing UF organization as the "parent" of the new organization.  Every UF organization has a parent -- an organization it reports to.  If you are unsure about the parent _do not guess_, post the question as an issue in GitHub
+1. Add a UF Entity assertion.  All UF Organizations must have a UF entity assertion.  Click on Edit  this Individual, find the existing type assertions listed on the left.  Click on Add, select ufVivo:UFEntity from the available type assertions.  Select OK.  
+1. Optional.  Add a department ID (deptid).  Deptid is an 8 digit number assigned to every UF organization that has budget and/or has people assigned to it.  If you do not assign a deptid, the organization will never be the home department for people.  An entity can have more than one deptid.
+1. Optional.  Add additional attributes regarding the organization -- web site address, photo, email, phone, mailing address, text description.
+
+*Note:* Until a deptid is added to the organization, no people will be associated with the organization and no grant award can be associated with the organization.  
 
 ## How to retire a UF organization
 
