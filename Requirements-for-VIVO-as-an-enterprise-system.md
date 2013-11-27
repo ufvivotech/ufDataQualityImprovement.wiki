@@ -19,4 +19,4 @@ UF would consider having VIVO be an enterprise system -- one officially recogniz
     1. Biosketch
     1. Vitae
     1. Visualizations
-    1. Reports -- T32
+    1. Reports -- T32, Resource pages
