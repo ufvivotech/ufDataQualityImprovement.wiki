@@ -3,8 +3,8 @@ UF would consider having VIVO be an enterprise system -- one officially recogniz
 1. Solid ingests for all domains
     1. **Under Development** Grants
     1. **Finish Documentation** People, contact, position, privacy.  The person ingest is running properly.  We need to document the process of person ingest.
-    1. **In Progress** Courses
-    1. **Completed** Papers
+    1. **In Progress** Courses. Document process in the wiki.
+    1. **Completed** Papers. Move documentation to the wiki.
     1. **Completed** UF Orgs.  UF Orgs are currently up to date.  See [process](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Maintaining-the-UF-Organizational-Structure) regarding org maintenance.
 1. Solid procedures and definitions for all data elements. Significant work remains to document processes and best practices for the elements in the VIVO index.
 1. Data integrity improvements:
