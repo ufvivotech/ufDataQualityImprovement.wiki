@@ -16,7 +16,7 @@ UF would consider having VIVO be an enterprise system -- one officially recogniz
     1. Papers written (custom interface required, enter via DOI)
     1. Grants obtained prior to UF (custom interface required)
 1. Improved data extract.  In particular:
-    1. Visualizations
     1. Reports -- T32, Resource pages
+    1. Visualizations
     1. Biosketch
     1. Vitae
