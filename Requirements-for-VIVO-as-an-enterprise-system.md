@@ -14,7 +14,7 @@ UF would consider having VIVO be an enterprise system -- one officially recogniz
 1. Improved data extract.  In particular:
     1. Reports
         1. Top papers. **Complete**
-        1. CTSI Pilot awards.  **Complete*
+        1. CTSI Pilot awards.  **Complete**
         1. NIH public Access Compliance.  **Complete**
         1. Current Papers by UF authors.  **Complete**
         1. UF Centers, Core Labs and Institutes.  **Complete**
