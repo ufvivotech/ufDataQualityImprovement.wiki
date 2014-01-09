@@ -5,6 +5,7 @@ This Wiki Page is a holding pen for future projects and efforts regarding VIVO a
 ## At UF
 
 1. Create research catalog.  Spoke with Melissa about annotation type for ISF.  We will go ahead with our own ontology extensions and match up to ISF when it is available.  Chris has drafted workflow.  Group will reconvene in early April to move the process side along.
+1. Establish provenance for VIVO entities -- grant, org, person, course, paper.  Use W3C prov:
 1. Run PMED checks to find additional papers for UF authors.  This could be difficult.  The Harvard interface has a high false positive rate.
 1. Write a claiming interface for VIVO papers.  Difficult.
 1. Citing Data.  Make sure VIVO is ready to cite data.  Write a help page on citing data.  Promote citing data.  See Micah Altman's 2007 paper on citing data.
