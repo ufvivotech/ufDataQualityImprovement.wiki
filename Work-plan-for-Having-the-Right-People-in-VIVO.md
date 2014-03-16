@@ -1,4 +1,4 @@
-UF struggled to define the set of UF people who should automatically have profiles in VIVO.  Using a combination processes, UF VIVO has assembled a large collection (about 52,000) of people identified as “UF Entity,” that is, a person who has one or more known affiliations with the university.
+UF struggled to define the set of UF people who should automatically have profiles in VIVO.  Using a combination of processes, UF VIVO has assembled a large collection (about 52,000) of people identified as “UF Entity,” that is, a person who has one or more known affiliations with the university.
 
 As of this writing, about 32,000 of the 52,000 UF people (foaf:Person and ufVivo:UFEntity) have UFIDs, confirming that the entity in VIVO is associated with a human known to UF.
 
@@ -25,7 +25,7 @@ The current (Nov 2013) UF VIVO contains many people should not be in VIVO.  With
     * **Completed** Person ingest creates people, marks people as current, updates contact and position information, implements university privacy practices.
     * **In progress** Grant ingest will not create people.  Investigators always have a UFID and will be added by the person ingest.
     * **Completed** Course ingest does not create people.  Instructors always have a UFID and are added by the person ingest.
-    * **Reconsider** Paper ingest creates authors.  Authors may or not have UFID.  UF authors _should_ have UFID.  Consider having all UF authors matched to people with contact data.
+    * **Completed** Paper ingest creates authors.  Authors may or not have UFID.  If the indexing service indicates that the author is at UF, the paper ingest will 1) add the paper to a person if there is only one person with that name at UF, 2) add a person if there is no one with the name at UF.  This is known as a UF author "stub" -- we don't know much about the person other than their name and that they wrote a paper.  We could ask one of the other authors on the paper to identify the unknown author. 3) IF multiple people at UF have the same name as the author of the paper, a "disambiguation list" of options is produced by the paper ingest.  This list is reviewed manually and the appropriate author is selected.
 1. **Completed** Stop the directory harvest from creating people.  The directory does not contain sufficient information to determine if a person is appropriate to add to VIVO.  The directory harvest has been retired.
 1. **Completed** Create a new [Person Ingest] (python-based) that will use HR records from the enterprise data warehouse to create a list of people who should be in VIVO based on the aforementioned rules.
 1. **Completed** Develop an ontology extension for distinguishing people who do not have a current UF affiliation from those that do.
