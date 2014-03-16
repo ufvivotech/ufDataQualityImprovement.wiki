@@ -64,10 +64,10 @@ Note that the course ingest does not provide home department, nor contact inform
 
 ## Current State
 
-The course ingest has performed well.  All courses and course sections back to 2004 are present in VIVO.  We are unable to go further back to due to a “gap” in the Office of the university Registrar's data.  They misplaced a semester's worth of data.  Rather than show the gap in VIVO, we prefer to have complete data following the gap.
+The course ingest has performed well.  All courses and course sections back to 2008 are present in VIVO.  We are unable to go further back to due to a “gap” in the Office of the University Registrar's data.  They misplaced a semester's worth of data.  Rather than show the gap in VIVO, we prefer to have complete data following the gap.
 
-The course ingest should be run by hand approximately two months after the end of each semester.  So, for example, the fall semester courses might be loaded in March.  This is to give the university time to create final records for the sections offered and the instructors of each.  VIVO is loaded once per semester.  We do not update data automatically based on changes in the Registrar's data.  As a result, rare inaccuracies may appear in the VIVO data.  Should these become an issue for any individual, the VIVO team is happy to perform the manual edits necessary to correct the problem.
+The course ingest should be run by hand approximately three months after the end of each semester.  So, for example, the fall semester courses might be loaded in April.  This is to give the university time to create final records for the sections offered and the instructors of each.  VIVO is loaded once per semester.  We do not update data automatically based on changes in the Registrar's data.  As a result, rare inaccuracies may appear in the VIVO data.  Should these become an issue for any individual, the VIVO team is happy to perform the manual edits necessary to correct the problem.
 
 After discussion with the Registrar's office, the new academic term can be added, and the harvest run to add the entities, attributes and relationships previously described.
 
-As of this writing, the fall 2012 has not been loaded.  The course ingest is capable of creating new instructor entities and minor modifications will be needed to the ingest to insure that privacy flags are handled properly.
+Courses for spring, summer and fall of 2012 have been added to VIVO.  The course ingest is capable of creating new instructor entities and minor modifications will be needed to the ingest to insure that privacy flags are handled properly.
