@@ -29,5 +29,9 @@ UF would consider having VIVO be an enterprise system -- one officially recogniz
     1. Grants obtained prior to UF (custom interface required)
 1. Improve documentation for all elements of UF VIVO.
 1. Remove features that don't work, or substitute for features that do work.
+    1. DV-Docs. **Removed**
+    1. Map of Science
+    1. Co-author network
+    1. Co-funded network
 1. Create a VIVO Dashboard of reports and visualizations coming from VIVO.
 1. VIVO app for mobile devices supporting self-edit, expert-finding.
