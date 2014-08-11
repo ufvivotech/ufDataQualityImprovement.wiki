@@ -7,6 +7,8 @@ Daily processes and checks insure that VIVO is working properly and that people 
 * Data clean-up issues from github
 * Answer email, support users
 * Web site check
+* Data requests, if any
+* Add new faculty, if any
 
 ## Weekly
 
