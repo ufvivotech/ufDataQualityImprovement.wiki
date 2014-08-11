@@ -20,7 +20,7 @@ Weekly processes cover the major ingest processes -- people, papers, and grants.
 
 Monthly processes update the data that changes less frequently.  As with the weekly processes, these monthly processes insure high quality data for VIVO users.
 
-* [Oganizational Updates]()
+* [Oganizational Updates](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Maintaining-the-UF-Organizational-Structure)
 * [Entity Counts]()
 
 ## Quarterly
