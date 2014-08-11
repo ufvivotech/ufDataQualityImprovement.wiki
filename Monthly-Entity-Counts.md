@@ -10,6 +10,8 @@ Counts of entities in VIVO are updated each month on the CTSI web site.  You can
 
 ## Sample output
 
+The sample output below has been slightly edited to reduce the column width for display on this page.
+
      ---------------------------------------------------------------------------
      | orgs  | uf_orgs | people | uf_pe | pubs   | grants | courses | sections |
      ===========================================================================
