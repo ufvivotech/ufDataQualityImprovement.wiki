@@ -1,4 +1,4 @@
-Counts of entities in VIVO are updated each month on the CTSI web site.  You can find the entity counts [here](http://www.ctsi.ufl.edu/research/additional-services/vivo/vivo-data-status/).
+Counts of entities in VIVO are updated each month on the CTSI web site.  You can find the entity counts on the CTSI web site page [VIVO Data Staus](http://www.ctsi.ufl.edu/research/additional-services/vivo/vivo-data-status/).
 
 ## Procedure for Updating Counts
 
