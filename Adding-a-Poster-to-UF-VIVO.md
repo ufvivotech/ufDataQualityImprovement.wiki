@@ -33,7 +33,6 @@ The poster entry is now created in VIVO.  You will see it on your profile.  Clic
 * Add the authors.  Click on the plus sign next to Authors.  Add authors one by one by giving the name of the author, verifying you have selected the correct author and pressing Save.  Once the authors have been entered, press return to Publication.
 * Add a web page.  Click the web page link, select Full Text URL as the type of link.  Enter the URL that was created by UF Digital Collections for your poster materials.  Enter a name for the web page. You may want to say something simple such as "Poster PDF and PowerPoint at UF Digital Collections."
 * Add subject areas.  These can be selected from a controlled vocabulary such as UMLS or GEMET, or you can add a concept using your own terminology.  Materials that specify a concept are cross-linked to the concept.
-* Add keywords.  These are free text entires that can be searched by VIVO search.  They will not be cross-linked.
 
 Your poster is now well-specified in VIVO.  Your profile has another well-defined entry.  Your poster can easily be found using VIVO search.  The materials of your poster can be easily downloaded from UF Digital Collections.
 
