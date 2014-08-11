@@ -10,7 +10,7 @@ We put the information here so that we can all see it.  We can improve the quali
 
 ## Data Management
 
-[UF VIVO Data Management]() is described as a set of daily, weekly, monthly, quarterly and annual processes.  By executing these processes, the data in UF VIVO grows in quantity and improves in quality.  
+[UF VIVO Data Management](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/VIVO-Data-Management) is described as a set of daily, weekly, monthly, quarterly and annual processes.  By executing these processes, the data in UF VIVO grows in quantity and improves in quality.  
 
 ## Types of pages
 
