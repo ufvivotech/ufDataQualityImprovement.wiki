@@ -1,7 +1,7 @@
 UF would consider having VIVO be an enterprise system -- one officially recognized by UF, with communication coming from the VPR, Provost, Library, CTSI, HSC. The following items are needed to make this happen:
 
 1. Solid ingests for all domains
-    1. Grants.  **Under development**.  Will be run each week.
+    1. Grants.  **Complete**.  Run each week.
     1. People.  **Complete**.  Run each week.
     1. Courses. **Complete**. Run three months after each term ends to allow Registrar to udate the instructors of record.
     1. Papers.  **Complete**. Run each week.
