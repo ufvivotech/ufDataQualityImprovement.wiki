@@ -34,3 +34,6 @@ Some data changes less frequently and needs to be reviewed an updated on a quart
 ## Annually
 
 The annual processes insure that the VIVO community is well informed of the progress of VIVO over time.
+
+* Annual Report
+* VIVO Conference.  The [VIVO Conference](htp://vivoconference.org), held annually each year in the fall, provides a unique opportunity to share the work of UF VIVO with the world VIVO community.  
