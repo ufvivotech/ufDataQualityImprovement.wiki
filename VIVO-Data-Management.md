@@ -12,7 +12,7 @@ Daily processes and checks insure that VIVO is working properly and that people 
 
 Weekly processes cover the major ingest processes -- people, papers, and grants.  Each is run each week and checked to insure high quality data for VIVO users.
 
-* [Publication ingest]()
+* [Publication ingest](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Ingest-Publications)
 * [People ingest](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Ingest-People)
 * [Grant ingest](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Ingest-Courses)
 
