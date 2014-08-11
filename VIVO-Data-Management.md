@@ -29,6 +29,8 @@ Monthly processes update the data that changes less frequently.  As with the wee
 
 Some data changes less frequently and needs to be reviewed an updated on a quarterly basis.
 
+* [Course ingest](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Ingest-Courses) should be done several months after the end of the fall, spring and summer terms.  
+
 ## Annually
 
 The annual processes insure that the VIVO community is well informed of the progress of VIVO over time.
