@@ -1,19 +1,29 @@
-# Daily
+## Daily
 
 Daily processes and checks insure that VIVO is working properly and that people using VIVO are supported.
 
-# Weekly
+* Log Review
+* Dchecker review
+* Data clean-up issues from github
+* Answer email, support users
+* Web site check
+
+## Weekly
 
 Weekly processes cover the major ingest processes -- people, papers, and grants.  Each is run each week and checked to insure high quality data for VIVO users.
 
-# Monthly
+* [Publication ingest]()
+* [People ingest]()
+* [Grant ingest]()
+
+## Monthly
 
 Monthly processes update the data that changes less frequently.  As with the weekly processes, these monthly processes insure high quality data for VIVO users.
 
-# Quarterly
+## Quarterly
 
 Some data changes less frequently and needs to be reviewed an updated on a quarterly basis.
 
-# Annually
+## Annually
 
 The annual processes insure that the VIVO community is well informed of the progress of VIVO over time.
