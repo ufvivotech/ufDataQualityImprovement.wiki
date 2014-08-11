@@ -10,7 +10,7 @@ UF would consider having VIVO be an enterprise system -- one officially recogniz
 1. Solid procedures and definitions for all data elements. Significant work remains to document processes and best practices for the elements in the VIVO index.
 1. Data integrity improvements:
     1. Remove all people who should not be in VIVO.
-    1. Link checker. **Complete**.  The link checker can find all bad links in VIVO and report them for repair! or remove them.
+    1. Link checker. **Complete**.  The link checker can find all bad links in VIVO and report them for repair or remove them.
 1. Improved data extract.  In particular:
     1. Reports
         1. Top papers. **Complete**
