@@ -8,6 +8,10 @@ We have a wiki to document what we are doing with data in VIVO -- where it comes
 
 We put the information here so that we can all see it.  We can improve the quality of the wiki pages as we go.  Better to have something that we can improve than nothing at all.
 
+## Data Management
+
+[UF VIVO Data Management]() is described as a set of daily, weekly, monthly, quarterly and annual processes.  By executing these processes, the data in UF VIVO grows in quantity and improves in quality.  
+
 ## Types of pages
 
 We can start with a few simple types of pages.  And a few pages that do not fit the types.
