@@ -81,6 +81,12 @@ The output of the query is shown in the table below, which shows the number of d
 	37      1
 	71      1
 	79      1
+
+# org_check
+
+org_check is a utility which should be run at least once each month to insure that deptids are being properly attributed to UF organizational units.  org_check compares a list of university deptids to the deptids in VIVO and brings VIVO up to date as necessary be generating ADD RDF for VIVO.
+
+See the [README](https://github.com/mconlon17/vivo-org-check/blob/master/README.md) for more information and a process for running org_check.
 	
 # Types of organizations
 
