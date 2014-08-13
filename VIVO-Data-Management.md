@@ -17,6 +17,7 @@ Weekly processes cover the major ingest processes -- people, papers, and grants.
 * [Publication ingest](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Ingest-Publications)
 * [People ingest](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Ingest-People)
 * [Grant ingest](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Ingest-Courses)
+* [Study ingest](https://github.com/mconlon17/vivo-add-studies) (under development)
 
 ## Monthly
 
