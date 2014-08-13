@@ -14,10 +14,10 @@ Daily processes and checks insure that VIVO is working properly and that people 
 
 Weekly processes cover the major ingest processes -- people, papers, and grants.  Each is run each week and checked to insure high quality data for VIVO users.
 
-* [Publication ingest](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Ingest-Publications)
-* [People ingest](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Ingest-People)
-* [Grant ingest](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Ingest-Courses)
-* [Study ingest](https://github.com/mconlon17/vivo-add-studies) (under development)
+* [Publication ingest](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Ingest-Publications). Add papers and other publications to VIVO.  Typically 125 per week.
+* [People ingest](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Ingest-People). Add and update people, positions and contact information in VIVO from information provided by UF Human Resources, and the UF Directory.
+* [Grant ingest](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Ingest-Courses). Update award information, including new awards and changes to existing awards, using data provided by the Division of Sponsored Programs.
+* [Study ingest](https://github.com/mconlon17/vivo-add-studies) (under development). Add studies and update existing studies from data provided by the UF CTSI.
 
 ## Monthly
 
