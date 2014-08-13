@@ -37,5 +37,6 @@ Some data changes less frequently and needs to be reviewed an updated on a quart
 
 The annual processes insure that the VIVO community is well informed of the progress of VIVO over time.
 
+* [Add Cities](https://github.com/mconlon17/vivo-add-cities). Review the cities in VIVO and the cities in the United States with populations over 100,000 from the list provided by Wikipedia.  If there are cities to add, add them.
 * [Annual Report](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Annual-Report).
 * VIVO Conference.  The [VIVO Conference](htp://vivoconference.org), held annually each year in the fall, provides a unique opportunity to share the work of UF VIVO with the world VIVO community.  
