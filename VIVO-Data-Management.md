@@ -30,7 +30,8 @@ Monthly processes update the data that changes less frequently.  As with the wee
 
 Some data changes less frequently and needs to be reviewed an updated on a quarterly basis.
 
-* [Course ingest](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Ingest-Courses) should be done several months after the end of the fall, spring and summer terms.  
+* [Course ingest](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Ingest-Courses) should be done several months after the end of the fall, spring and summer terms.
+* [Add Buildings](https://github.com/mconlon17/vivo-add-buildings/blob/master/README.md). Update the list of buildings at UF from data provided by Facilities Planning.
 
 ## Annually
 
