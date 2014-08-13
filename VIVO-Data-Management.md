@@ -24,7 +24,7 @@ Weekly processes cover the major ingest processes -- people, papers, and grants.
 Monthly processes update the data that changes less frequently.  As with the weekly processes, these monthly processes insure high quality data for VIVO users.
 
 * [Oganizational Updates](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Maintaining-the-UF-Organizational-Structure).  Update the organizational structure of the university as represented in VIVO.
-* [Entity Counts](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Monthly-Entity-Counts). UPdate the [VIVO Data Status page](http://www.ctsi.ufl.edu/research/additional-services/vivo/vivo-data-status/) at the UF CTSI.
+* [Entity Counts](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Monthly-Entity-Counts). Update the [VIVO Data Status page](http://www.ctsi.ufl.edu/research/additional-services/vivo/vivo-data-status/) at the UF CTSI.
 * [Link Checker](https://github.com/mconlon17/vivo-link-checker). Review, repair, remove broken links on web page entities in VIVO.
 
 ## Quarterly
