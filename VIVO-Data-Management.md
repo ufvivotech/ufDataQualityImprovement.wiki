@@ -33,6 +33,7 @@ Some data changes less frequently and needs to be reviewed an updated on a quart
 
 * [Course ingest](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Ingest-Courses) should be done several months after the end of the fall, spring and summer terms.
 * [Add Buildings](https://github.com/mconlon17/vivo-add-buildings/blob/master/README.md). Update the list of buildings at UF from data provided by Facilities Planning.
+* [SJR](https://github.com/mconlon17/vivo-sjr). The Scholarly Journal Rankings (SJR) om SciMago should be updated quarterly. SJR provides an assessment of each journal and a ranking.  Rankings change and journals are added through the publication ingest.  The SJR process insures current ranking information for each journal.
 
 ## Annually
 
