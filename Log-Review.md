@@ -8,12 +8,12 @@ VIVO produces logs each day that contain all actions taken in the triple store.
 
 where the two parameters are:
 
-* Days of logs to include.  7 provides a week.  Running with 7 every day provides a rolling 7 day view of activity.  During any seven day period, you should see a paper ingest, a grants ingest and a person ingest.
-* Number of items to include in subject, predicate, object frequency tables.
+    * Days of logs to include.  7 provides a week.  Running with 7 every day provides a rolling 7 day view of activity.  During any seven day period, you should see a paper ingest, a grants ingest and a person ingest.
+    * Number of items to include in subject, predicate, object frequency tables.
 1. Inspect the report:
-* Do you see all the ingests?  They appear correct? Volumes appear correct?  Report problems to those running the ingests.
-* Make note of non-core users.  Is the number growing?  What are they editing?  Is it being done properly?  If not, there may be an opportunity to improve the data and train the user.
-* Make note of subjects, predicates, objects involved in changes.  As expected?  If not, consider further inspection using SPARQL queries and/or em,ail posts to the lists and/or discussion at VIVO team meeting. 
+    * Do you see all the ingests?  They appear correct? Volumes appear correct?  Report problems to those running the ingests.
+    * Make note of non-core users.  Is the number growing?  What are they editing?  Is it being done properly?  If not, there may be an opportunity to improve the data and train the user.
+    * Make note of subjects, predicates, objects involved in changes.  As expected?  If not, consider further inspection using SPARQL queries and/or em,ail posts to the lists and/or discussion at VIVO team meeting. 
 
 ## Notes
 
