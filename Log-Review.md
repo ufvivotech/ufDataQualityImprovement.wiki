@@ -13,7 +13,7 @@ where the two parameters are:
 1. Inspect the report:
 * Do you see all the ingests?  They appear correct? Volumes appear correct?  Report problems to those running the ingests.
 * Make note of non-core users.  Is the number growing?  What are they editing?  Is it being done properly?  If not, there may be an opportunity to improve the data and train the user.
-* Make note of subjects, predicates, objects involved in changes.  As expected?  If not, consider further inspection using SPARQL queries and/or em,ail posts to the lists and/or discussion at VIVO team meting. 
+* Make note of subjects, predicates, objects involved in changes.  As expected?  If not, consider further inspection using SPARQL queries and/or em,ail posts to the lists and/or discussion at VIVO team meeting. 
 
 ## Notes
 
