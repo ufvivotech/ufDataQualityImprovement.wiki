@@ -5,6 +5,7 @@ VIVO produces logs each day that contain all actions taken in the triple store.
 1. Run log_reports.py from the command line each day using
 
     python log_reports.py 7 300 > report.txt
+
 where the two parameters are:
     * Days of logs to include.  7 provides a week.  Running with 7 every day provides a rolling 7 day view of activity.  During any seven day period, you should see a paper ingest, a grants ingest and a person ingest.
     * Number of items to include in subject, predicate, object frequency tables.
