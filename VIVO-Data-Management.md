@@ -2,7 +2,7 @@
 
 Daily processes and checks insure that VIVO is working properly and that people using VIVO are supported.
 
-* Log Review
+* [Log Review](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Log-Review)
 * Dchecker review
 * Data clean-up issues from github
 * Answer email, support users
