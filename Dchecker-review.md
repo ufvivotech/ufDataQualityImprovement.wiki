@@ -33,6 +33,7 @@ dchecker is run each day and the results are mailed to a list.  The dchecker out
 
 ## Notes
 
+1.  For many errors, dchecker provides a URI for the entity involved.  This makes it very convenient to clean up the error.
 1. Removing positions, papers, grants and other complex entities from VIVO results in unconnected entities in VIVO. These are common.  When people delete positions, they are typically just deleting the connection of the position to the person.  he position and its assertions remain in the triple sore.  dchecker finds and reports these.  Deleting the position corrects the problem.
 
  
