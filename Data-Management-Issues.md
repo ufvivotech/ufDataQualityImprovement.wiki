@@ -4,10 +4,12 @@ This repository has an issues list related to VIVO.  Some of the issues have to 
 
 Issues are generated from several sources:
 1. Inspection of pages.  As you visit pages, you should notice data issues -- missing end dates for positions, duplicate papers or grants, stub people for UF faculty.  There are many reasons for poor quality data.  Some are listed here:
+
     * Self-edit.  UF allows self-edit.  This generates some data and puts the faculty in control of their materials, but self-edit also leads to quality issues.
     * Ingest errors.  The ingests are complex and are never perfect.  They are undergoing constant refinement.
     * UF Data Quality.  This is a big issue.  VIVO is taking data from the operational systems.  It may or may not be correct or complete.
     * Historical practices.  UF VIVO was created during the NH grant period 2009-2011.  Quite a bit was learned about UF data and VIVO practices.  Some data remain that may need additional attention.
+
 1. Query results.  As you run queries you will notice issues with the data.  A paper's publication date may be impossible, a referent may be missing, a label may be missing.
 1. Email.  People report data issues via email.  These should be recorded as issues and resolved.
 1. The weekly meeting.  Data quality issues are discussed, leading to data management issues.
