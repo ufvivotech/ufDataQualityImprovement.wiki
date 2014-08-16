@@ -3,6 +3,7 @@ This repository has an issues list related to VIVO.  Some of the issues have to 
 ## Adding Issues
 
 Issues are generated from several sources:
+
 1. Inspection of pages.  As you visit pages, you should notice data issues -- missing end dates for positions, duplicate papers or grants, stub people for UF faculty.  There are many reasons for poor quality data.  Some are listed here:
 
     * Self-edit.  UF allows self-edit.  This generates some data and puts the faculty in control of their materials, but self-edit also leads to quality issues.
