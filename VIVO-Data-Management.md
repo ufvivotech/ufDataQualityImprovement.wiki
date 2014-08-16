@@ -4,7 +4,7 @@ Daily processes and checks insure that VIVO is working properly and that people 
 
 * [Log Review](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Log-Review)
 * [Dchecker review](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Dchecker-review)
-* Data clean-up issues from github
+* Data management issues from github
 * Answer email, support users
 * Web site check
 * Data requests, if any
