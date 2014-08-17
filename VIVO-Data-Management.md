@@ -7,7 +7,7 @@ Daily processes and checks insure that VIVO is working properly and that people 
 * [Data management issues in this repository](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Data-Management-Issues)
 * [Answer email, support users](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Answer-Email)
 * [Web site check](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Web-Site-Check)
-* Data requests, if any
+* [Data requests, if any](https://github.com/ufvivotech/ufDataQualityImprovement/wiki/Data-Requests)
 * Add new faculty, if any
 
 ## Weekly
