@@ -16,7 +16,9 @@ Sally asks that Johnnie be added.  Johnnie is added.  Sally is told that Johnnie
 ## Add to VIVO
 1. From Site Admin, select Add Entity, pull down to person.
 1. Add the label for the person in the form last name, space, comma, first name, space, middle initial.
-1. In Edit Individual, add UF Entity as a type.
+1. In Edit Individual:
+    1. Add UF Entity as a type.
+    1. Add VIVOOptIn as a type.  This indicates that the individual has requested to be in VIVO and the request has been recorded (see above).
 1. Add the person's GatorLink (optional), UFID (required), phone (optional), email (optional), and link to Home Department (find UFID in enterprise data and determine home department).
 1. Add a type for the person.  UF uses the following types for its people:
     * Postdoc
