@@ -8,7 +8,7 @@ Not all UF organizations are represented in UF VIVO.  See Expectations, below.
 VIVO may contain organizations that no longer exist, such as the College of Architecture.  It is often necessary to have these organizations in VIVO to express facts about a person's work history.  Such organizations have successor organizations.
 
 ## Department IDs
-UF supports the concept of a department ID or Deptid.  Unfortunately, Deptid, is actually an accounting concept, not strictly and organizational concept.  One department can have many deptids.  Deptids can be associated with non-organizational units -- trucks, facilities, and others.  UF has currently assigned more than 4500 deptids.  Just over 900 UF organizations are represented in VIVO.  Many organizations have more than one deptid and many UF organizations in VIVO have no deptid.
+UF supports the concept of a department ID or Deptid.  Unfortunately, Deptid, is actually an accounting concept, not strictly an organizational concept.  One department can have many deptids.  Deptids can be associated with non-organizational units -- trucks, facilities, and others.  UF has currently assigned more than 4500 deptids.  Just over 900 UF organizations are represented in VIVO.  Many organizations have more than one deptid and many UF organizations in VIVO have no deptid.
 
 The SPARQL query below lists the UF organizations alphabetically with a count of the number of deptids of each:
 
